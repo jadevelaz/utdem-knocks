@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  /* Utah Democratic Party palette (sampled from the UDP wordmark) */
+  --color-brand: #1b4e7f;
+  --color-brand-dark: #123a61;
+  --color-brand-light: #4aa9e0;
+  --color-gold: #fbc02d;
+  --color-alert: #d9381e;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.4s ease-out both;
+}
